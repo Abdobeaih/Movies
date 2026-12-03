@@ -48,26 +48,4 @@
           }
         });
       });
-         tailwind.config = {
-        theme: {
-          extend: {
-            colors: {
-              'main': '#ff2c1f',
-              'text': '#020307',
-              'bg': '#fff',
-            },
-            fontFamily: {
-              'poppins': ['Poppins', 'sans-serif'],
-            },
-            animation: {
-              'fade-in': 'fadeIn 0.5s ease-in-out',
-            },
-            keyframes: {
-              fadeIn: {
-                '0%': { opacity: '0' },
-                '100%': { opacity: '1' },
-              }
-            }
-          }
-        }
-      }
+
