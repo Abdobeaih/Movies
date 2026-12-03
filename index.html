@@ -4,18 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Movies App</title>
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
+    <meta name="description" content="Browse trending and upcoming movies, book tickets and subscribe for updates." />
+    <link rel="icon" href="data:," />
+    <!-- Tailwind CSS (compiled) -->
+    <link rel="stylesheet" href="tailwind.css" />
     <!-- icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'" />
     <!-- fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="preload" as="font" type="font/woff2" href="fonts/poppins-latin-400-normal.woff2" crossorigin />
     <link rel="stylesheet" href="style.css">
+    <link rel="preload" as="image" href="img/home3.jpg" fetchpriority="high" />
     
   </head>
   <body class="bg-text font-poppins text-bg">
@@ -34,11 +32,12 @@
         <li><a class="navbar-link text-main md:text-bg" href="#coming">Coming Soon</a></li>
         <li><a class="navbar-link text-main md:text-bg" href="#newsletter">Newsletter</a></li>
       </ul>
-      <a href="#" class="btn bg-main text-bg py-2 px-6 rounded font-normal hidden md:block">Sign In</a>
+      <a href="#" class="btn bg-[#d41a0e] text-bg py-2 px-6 rounded font-normal hidden md:block">Sign In</a>
     </header>
     <!-- end navbar -->
     
     <!-- Home -->
+    <main id="main">
     <section id="home" class="home-section w-full min-h-screen pt-16 flex items-center">
       <div class="container mx-auto px-4 md:px-16 lg:px-24 py-24 md:py-36">
         <div class="max-w-2xl animate-fade-in">
@@ -47,7 +46,7 @@
             Spider-Man<br />
             Far From Home
           </h2>
-          <a href="#" class="btn bg-main text-bg py-3 px-8 rounded font-medium inline-block mt-4 hover:bg-[#fa1216] transition-colors">Book Now</a>
+          <a href="#" class="btn bg-[#d41a0e] text-bg py-3 px-8 rounded font-medium inline-block mt-4 hover:bg-[#fa1216] transition-colors">Book Now</a>
         </div>
       </div>
     </section>
@@ -61,7 +60,7 @@
           <!-- Box 1 -->
           <div class="group cursor-pointer">
             <div class="overflow-hidden rounded-lg">
-              <img src="img/m1.jpg" alt="Venom" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
+              <img loading="lazy" decoding="async" src="img/m1.jpg" alt="Venom" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
             </div>
             <h3 class="text-main font-medium mt-3">Venom</h3>
             <span class="text-sm">120min | Action</span>
@@ -69,7 +68,7 @@
           <!-- Box 2 -->
           <div class="group cursor-pointer">
             <div class="overflow-hidden rounded-lg">
-              <img src="img/m2.jpg" alt="Dunkirk" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
+              <img loading="lazy" decoding="async" src="img/m2.jpg" alt="Dunkirk" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
             </div>
             <h3 class="text-main font-medium mt-3">Dunkirk</h3>
             <span class="text-sm">105min | Adventure</span>
@@ -77,7 +76,7 @@
           <!-- Box 3 -->
           <div class="group cursor-pointer">
             <div class="overflow-hidden rounded-lg">
-              <img src="img/m3.jpg" alt="Batman & Superman" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
+              <img loading="lazy" decoding="async" src="img/m3.jpg" alt="Batman & Superman" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
             </div>
             <h3 class="text-main font-medium mt-3">Batman & Superman</h3>
             <span class="text-sm">100min | Thriller</span>
@@ -85,7 +84,7 @@
           <!-- Box 4-->
           <div class="group cursor-pointer">
             <div class="overflow-hidden rounded-lg">
-              <img src="img/m4.jpg" alt="John Wick" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
+              <img loading="lazy" decoding="async" src="img/m4.jpg" alt="John Wick" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
             </div>
             <h3 class="text-main font-medium mt-3">John Wick</h3>
             <span class="text-sm">120min | Adventure</span>
@@ -93,7 +92,7 @@
           <!-- Box 5-->
           <div class="group cursor-pointer">
             <div class="overflow-hidden rounded-lg">
-              <img src="img/m5.jpg" alt="Aquaman" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
+              <img loading="lazy" decoding="async" src="img/m5.jpg" alt="Aquaman" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
             </div>
             <h3 class="text-main font-medium mt-3">Aquaman</h3>
             <span class="text-sm">130min | Action</span>
@@ -101,7 +100,7 @@
           <!-- Box 6-->
           <div class="group cursor-pointer">
             <div class="overflow-hidden rounded-lg">
-              <img src="img/m6.jpg"  class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
+              <img loading="lazy" decoding="async" alt="Black Panther" src="img/m6.jpg"  class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
             </div>
             <h3 class="text-main font-medium mt-3">Black Panther</h3>
             <span class="text-sm">90min | Thriller</span>
@@ -109,7 +108,7 @@
           <!-- Box 7-->
           <div class="group cursor-pointer">
             <div class="overflow-hidden rounded-lg">
-              <img src="img/m7.jpg"  class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
+              <img loading="lazy" decoding="async" alt="Thor" src="img/m7.jpg"  class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
             </div>
             <h3 class="text-main font-medium mt-3">Thor</h3>
             <span class="text-sm">130min | Action</span>
@@ -117,7 +116,7 @@
           <!-- Box 8-->
           <div class="group cursor-pointer">
             <div class="overflow-hidden rounded-lg">
-              <img src="img/m8.png"  class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
+              <img loading="lazy" decoding="async" alt="Bumblebee" src="img/m8.png"  class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
             </div>
             <h3 class="text-main font-medium mt-3">Bumblebee</h3>
             <span class="text-sm">130min | Action</span>
@@ -125,7 +124,7 @@
           <!-- Box 9-->
           <div class="group cursor-pointer">
             <div class="overflow-hidden rounded-lg">
-              <img src="img/m9.jpg" aclass="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
+              <img loading="lazy" decoding="async" alt="Mortal Engines" src="img/m9.jpg" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
             </div>
             <h3 class="text-main font-medium mt-3">Mortal Engines</h3>
             <span class="text-sm">100min | Action</span>
@@ -133,7 +132,7 @@
           <!-- Box 10-->
           <div class="group cursor-pointer">
             <div class="overflow-hidden rounded-lg">
-              <img src="img/m10.jpg"  class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
+              <img loading="lazy" decoding="async" alt="UnderWorld Blood Wars" src="img/m10.jpg"  class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
             </div>
             <h3 class="text-main font-medium mt-3">UnderWorld Blood Wars</h3>
             <span class="text-sm">100min | Action</span>
@@ -150,70 +149,70 @@
         <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6">
           <div class="group cursor-pointer">
             <div class="overflow-hidden rounded-lg">
-              <img src="img/coming1.jpg" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
+              <img loading="lazy" decoding="async" alt="Johnny English" src="img/coming1.jpg" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
             </div>
             <h3 class="text-main font-medium mt-3">Johnny English</h3>
             <span class="text-sm">80min | Comedy</span>
           </div>
           <div class="group cursor-pointer">
             <div class="overflow-hidden rounded-lg">
-              <img src="img/coming2.jpg"  class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
+              <img loading="lazy" decoding="async" alt="Warcraft" src="img/coming2.jpg"  class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
             </div>
             <h3 class="text-main font-medium mt-3">Warcraft</h3>
             <span class="text-sm">120min | Action</span>
           </div>
           <div class="group cursor-pointer">
             <div class="overflow-hidden rounded-lg">
-              <img src="img/coming3.jpg" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
+              <img loading="lazy" decoding="async" alt="Rampage" src="img/coming3.jpg" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
             </div>
             <h3 class="text-main font-medium mt-3">Rampage</h3>
             <span class="text-sm">108min | Adventure</span>
           </div>
           <div class="group cursor-pointer">
             <div class="overflow-hidden rounded-lg">
-              <img src="img/coming4.jpg" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
+              <img loading="lazy" decoding="async" alt="Iron Lady" src="img/coming4.jpg" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
             </div>
             <h3 class="text-main font-medium mt-3">Iron Lady</h3>
             <span class="text-sm">120min | Comedy</span>
           </div>
           <div class="group cursor-pointer">
             <div class="overflow-hidden rounded-lg">
-              <img src="img/coming5.jpg" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
+              <img loading="lazy" decoding="async" alt="Justice League" src="img/coming5.jpg" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
             </div>
             <h3 class="text-main font-medium mt-3">Justice League</h3>
             <span class="text-sm">120min | Adventure</span>
           </div>
           <div class="group cursor-pointer">
             <div class="overflow-hidden rounded-lg">
-              <img src="img/coming6.jpeg" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
+              <img loading="lazy" decoding="async" alt="Doctor Strange" src="img/coming6.jpeg" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
             </div>
             <h3 class="text-main font-medium mt-3">Doctor Strange</h3>
             <span class="text-sm">120min | Adventure</span>
           </div>
           <div class="group cursor-pointer">
             <div class="overflow-hidden rounded-lg">
-              <img src="img/coming7.jpg" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
+              <img loading="lazy" decoding="async" alt="Captain Marvel" src="img/coming7.jpg" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
             </div>
             <h3 class="text-main font-medium mt-3">Captain Marvel</h3>
             <span class="text-sm">120min | Adventure</span>
           </div>
           <div class="group cursor-pointer">
             <div class="overflow-hidden rounded-lg">
-              <img src="img/coming8.jpg" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
+              <img loading="lazy" decoding="async" alt="Black Widow" src="img/coming8.jpg" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
             </div>
             <h3 class="text-main font-medium mt-3">Black Widow</h3>
             <span class="text-sm">90min | Action</span>
           </div>
           <div class="group cursor-pointer">
             <div class="overflow-hidden rounded-lg">
-              <img src="img/coming9.jpg" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
+              <img loading="lazy" decoding="async" alt="Ant Man" src="img/coming9.jpg" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
             </div>
             <h3 class="text-main font-medium mt-3">Ant Man</h3>
             <span class="text-sm">110min | Adventure</span>
           </div>
           <div class="group cursor-pointer">
             <div class="overflow-hidden rounded-lg">
-              <img src="img/coming10.jpg" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
+              <img loading="lazy" decoding="async" alt="Guardiance Of The Galaxy" src="img/coming10.jpg" class="w-full h-64 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
             </div>
             <h3 class="text-main font-medium mt-3">Guardiance Of The Galaxy</h3>
             <span class="text-sm">120min | Adventure</span>
@@ -232,30 +231,31 @@
         </h2>
         <form class="w-full flex flex-col sm:flex-row gap-4 justify-center">
           <input class="email flex-grow py-3 px-4 rounded text-text focus:outline-none focus:ring-2 focus:ring-main" type="email" placeholder="Enter Email..." />
-          <input type="submit" value="Subscribe" class="btn bg-main text-bg py-3 px-8 rounded font-semibold uppercase cursor-pointer hover:bg-[#fa1216] transition-colors" />
+          <input type="submit" value="Subscribe" class="btn bg-[#d41a0e] text-bg py-3 px-8 rounded font-semibold uppercase cursor-pointer hover:bg-[#fa1216] transition-colors" />
         </form>
       </div>
     </section>
     <!-- Newsletter -->
     
     <!-- footer -->
+    </main>
     <section class="footer py-12 px-4 md:px-8 bg-gray-900">
       <div class="container mx-auto max-w-6xl flex flex-col md:flex-row justify-between items-center gap-6">
         <a href="index.html" class="logo text-lg font-semibold text-bg flex items-center gap-2">
           <i class="fa-solid fa-film text-2xl text-main"></i> Movies
         </a>
         <div class="social-icons flex gap-4">
-          <a href="#" class="w-12 h-12 rounded-full bg-bg text-main flex items-center justify-center text-xl hover:bg-main hover:text-bg transition-colors"> 
-            <i class="fa-brands fa-facebook"></i>
+          <a href="#" aria-label="Facebook" class="w-12 h-12 rounded-full bg-bg text-main flex items-center justify-center text-xl hover:bg-main hover:text-bg transition-colors"> 
+            <i class="fa-brands fa-facebook" aria-hidden="true"></i>
           </a>
-          <a href="#" class="w-12 h-12 rounded-full bg-bg text-main flex items-center justify-center text-xl hover:bg-main hover:text-bg transition-colors">
-            <i class="fa-brands fa-instagram"></i>
+          <a href="#" aria-label="Instagram" class="w-12 h-12 rounded-full bg-bg text-main flex items-center justify-center text-xl hover:bg-main hover:text-bg transition-colors">
+            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
           </a>
-          <a href="#" class="w-12 h-12 rounded-full bg-bg text-main flex items-center justify-center text-xl hover:bg-main hover:text-bg transition-colors">
-            <i class="fa-brands fa-twitter"></i>
+          <a href="#" aria-label="Twitter" class="w-12 h-12 rounded-full bg-bg text-main flex items-center justify-center text-xl hover:bg-main hover:text-bg transition-colors">
+            <i class="fa-brands fa-twitter" aria-hidden="true"></i>
           </a>
-          <a href="#" class="w-12 h-12 rounded-full bg-bg text-main flex items-center justify-center text-xl hover:bg-main hover:text-bg transition-colors">
-            <i class="fa-brands fa-tiktok"></i>
+          <a href="#" aria-label="TikTok" class="w-12 h-12 rounded-full bg-bg text-main flex items-center justify-center text-xl hover:bg-main hover:text-bg transition-colors">
+            <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
           </a>
         </div>
       </div>
